@@ -24,27 +24,23 @@
         .navbar {
             display: flex;
             justify-content: flex-start;
+            align-items: center; /* 確保Logo垂直居中 */
             padding: 20px 40px;
             background-color: #12312c;
         }
 
         .logo {
-            font-size: 24px;
-            font-weight: bold;
-            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #fff;
         }
 
-        .logo span {
-            display: inline-block;
-            width: 30px;
-            height: 30px;
-            background-color: #fff;
-            color: #12312c;
-            border-radius: 50%;
-            text-align: center;
-            line-height: 30px;
-            margin-right: 10px;
-            font-size: 14px;
+        /* 這裡是自定義圖片 Icon 的樣式 */
+        .logo img {
+            height: 50px; /* 稍微加大一點，讓 Logo 更顯眼 */
+            width: auto;
+            display: block;
         }
 
         /* 英雄横幅 (Hero Section) - 保持白色 */
@@ -59,18 +55,12 @@
         }
 
         .hero h1 {
-            font-size: 80px;
+            font-size: 90px; 
             font-weight: normal;
-            margin-bottom: 10px;
-        }
-
-        .hero p {
-            font-size: 20px;
-            color: #555;
             margin-bottom: 30px;
+            letter-spacing: 1px;
         }
 
-        /* 修改按钮样式与链接 */
         .btn-gold {
             display: inline-block;
             background-color: #a88c44; /* 金色按钮 */
@@ -150,6 +140,15 @@
             font-weight: bold;
         }
 
+        /* 自家品牌和代理品牌的分界线 */
+        .brand-separator {
+            width: 100%;
+            height: 2px;
+            background-color: #a88c44;
+            margin: 60px 0 40px 0;
+            opacity: 0.3;
+        }
+
         .brand-category {
             margin-top: 30px;
             margin-bottom: 10px;
@@ -205,17 +204,18 @@
 </head>
 <body>
 
-    <!-- 导航栏 -->
+    <!-- 导航栏 (已移除文字，只保留圖片) -->
     <header class="navbar">
-        <div class="logo"><span>T</span>TENERO</div>
+        <a href="/" class="logo">
+            <!-- 請把 src="logo.png" 改成你上傳的圖片檔名 -->
+            <img src="logo.png" alt="Tenero Logo">
+        </a>
     </header>
 
     <!-- 首屏横幅 -->
     <section class="hero">
         <div>
             <h1>Tenero</h1>
-            <p>追求完美的回響</p>
-            <!-- 这里改成了WhatsApp链接和新的文案 -->
             <a href="https://wa.me/85255777252?text=Tenero%20樂器報價查詢" target="_blank" class="btn-gold">立即聯絡我們獲得報價</a>
         </div>
     </section>
@@ -229,7 +229,7 @@
     <!-- 产品展示区 -->
     <section class="container" id="instruments">
         <h2 class="section-title">樂器一覽</h2>
-        <p class="section-subtitle">我們品牌樂器</p>
+        <p class="section-subtitle">自家品牌樂器</p>
 
         <div class="product-grid">
             
@@ -287,8 +287,12 @@
                 <span class="product-model">Tenero TS-EU-100</span>
             </div>
 
-            <!-- 代理品牌/配件/其他 -->
-            <div class="brand-category">代理品牌及打擊/其他樂器</div>
+            <!-- 巨大的分隔线 -->
+            <div class="brand-separator"></div>
+
+            <!-- 代理及批發品牌 -->
+            <p class="section-subtitle" style="margin-bottom: 0;">代理及批發樂器</p>
+            <div class="brand-category">打擊及配件樂器</div>
             <div class="product-item"><span class="product-name">木箱鼓</span><span class="product-model">--</span></div>
             <div class="product-item"><span class="product-name">夏威夷小結他 DIY 套裝</span><span class="product-model">--</span></div>
             <div class="product-item"><span class="product-name">夏威夷小結他</span><span class="product-model">--</span></div>
