@@ -14,7 +14,8 @@
 
         body {
             font-family: 'Georgia', 'Times New Roman', '宋体', 'SimSun', serif;
-            background-color: #0b241f; /* 深绿色背景 */
+            /* 公司主题色 #12312c */
+            background-color: #12312c; 
             color: #ffffff;
             line-height: 1.6;
         }
@@ -24,7 +25,7 @@
             display: flex;
             justify-content: flex-start;
             padding: 20px 40px;
-            background-color: #0b241f;
+            background-color: #12312c;
         }
 
         .logo {
@@ -38,7 +39,7 @@
             width: 30px;
             height: 30px;
             background-color: #fff;
-            color: #0b241f;
+            color: #12312c;
             border-radius: 50%;
             text-align: center;
             line-height: 30px;
@@ -46,11 +47,11 @@
             font-size: 14px;
         }
 
-        /* 英雄横幅 (Hero Section) */
+        /* 英雄横幅 (Hero Section) - 保持白色 */
         .hero {
             padding: 80px 20px 40px 40px;
             background-color: #ffffff;
-            color: #0b241f;
+            color: #12312c;
             min-height: 400px;
             display: flex;
             flex-direction: column;
@@ -69,17 +70,19 @@
             margin-bottom: 30px;
         }
 
+        /* 修改按钮样式与链接 */
         .btn-gold {
             display: inline-block;
             background-color: #a88c44; /* 金色按钮 */
             color: #ffffff;
-            padding: 12px 30px;
+            padding: 14px 32px;
             text-decoration: none;
             font-size: 16px;
             font-weight: bold;
             border: none;
             cursor: pointer;
             transition: background-color 0.3s;
+            border-radius: 2px;
         }
 
         .btn-gold:hover {
@@ -106,13 +109,6 @@
             font-size: 20px;
             margin-bottom: 40px;
             color: #ddd;
-        }
-
-        .divider {
-            width: 100%;
-            height: 1px;
-            background-color: rgba(255, 255, 255, 0.1);
-            margin: 80px 0;
         }
 
         /* 文本段落 */
@@ -166,7 +162,7 @@
 
         /* 页脚 - 联系方式 */
         .footer {
-            background-color: #061612;
+            background-color: #0b2320; 
             padding: 60px 20px;
             text-align: center;
         }
@@ -219,7 +215,8 @@
         <div>
             <h1>Tenero</h1>
             <p>追求完美的回響</p>
-            <a href="#instruments" class="btn-gold">探索樂器</a>
+            <!-- 这里改成了WhatsApp链接和新的文案 -->
+            <a href="https://wa.me/85255777252?text=Tenero%20樂器報價查詢" target="_blank" class="btn-gold">立即聯絡我們獲得報價</a>
         </div>
     </section>
 
