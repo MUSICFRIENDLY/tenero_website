@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenero Music - 樂器批發</title>
+    <style>
+        /* 基础重置与字体设定 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', '宋体', 'SimSun', serif;
+            background-color: #0b241f; /* 深绿色背景 */
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        /* 导航栏 */
+        .navbar {
+            display: flex;
+            justify-content: flex-start;
+            padding: 20px 40px;
+            background-color: #0b241f;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #fff;
+            color: #0b241f;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+
+        /* 英雄横幅 (Hero Section) */
+        .hero {
+            padding: 80px 20px 40px 40px;
+            background-color: #ffffff;
+            color: #0b241f;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 80px;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            background-color: #a88c44; /* 金色按钮 */
+            color: #ffffff;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-gold:hover {
+            background-color: #8c7535;
+        }
+
+        /* 容器与排版 */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 40px;
+            font-weight: normal;
+            letter-spacing: 2px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: #ddd;
+        }
+
+        .divider {
+            width: 100%;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.1);
+            margin: 80px 0;
+        }
+
+        /* 文本段落 */
+        .text-content p {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+
+        /* 产品列表样式 */
+        .product-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .product-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 16px;
+        }
+
+        .product-item:last-child {
+            border-bottom: none;
+        }
+
+        .product-name {
+            flex: 1;
+        }
+
+        .product-model {
+            color: #a88c44; /* 型号使用金色突出显示 */
+            font-weight: bold;
+        }
+
+        .brand-category {
+            margin-top: 30px;
+            margin-bottom: 10px;
+            color: #a88c44;
+            font-size: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 20px;
+            letter-spacing: 1px;
+        }
+
+        /* 页脚 - 联系方式 */
+        .footer {
+            background-color: #061612;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .footer h3 {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        .footer-info {
+            font-size: 16px;
+            line-height: 2;
+        }
+
+        .footer-info a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        .footer-info a:hover {
+            color: #a88c44;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 50px;
+            }
+            .hero {
+                padding: 40px 20px;
+            }
+            .product-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+                padding: 15px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="logo"><span>T</span>TENERO</div>
+    </header>
+
+    <!-- 首屏横幅 -->
+    <section class="hero">
+        <div>
+            <h1>Tenero</h1>
+            <p>追求完美的回響</p>
+            <a href="#instruments" class="btn-gold">探索樂器</a>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section class="container text-content">
+        <h2 class="section-title">關於我們品牌</h2>
+        <p>Tenero 專注於為學生與演奏者提供穩定、易上手且具性價比的樂器選擇，從弦樂到管樂，皆由專業團隊把關音色與品質。</p>
+    </section>
+
+    <!-- 产品展示区 -->
+    <section class="container" id="instruments">
+        <h2 class="section-title">樂器一覽</h2>
+        <p class="section-subtitle">我們品牌樂器</p>
+
+        <div class="product-grid">
+            
+            <!-- 弦乐器 -->
+            <div class="brand-category">弦樂器</div>
+            <div class="product-item">
+                <span class="product-name">小提琴 (1/4, 1/2, 3/4, 4/4)</span>
+                <span class="product-model">Tenero TESNV02</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">中提琴 (13", 14", 14.5", 15")</span>
+                <span class="product-model">Tenero TESVA02</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">大提琴 (1/4, 1/2, 3/4, 4/4)</span>
+                <span class="product-model">Tenero TESVC02</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">低音大提琴</span>
+                <span class="product-model">Tenero TS-VB-200</span>
+            </div>
+
+            <!-- 管乐器 -->
+            <div class="brand-category">管樂器</div>
+            <div class="product-item">
+                <span class="product-name">長笛</span>
+                <span class="product-model">Tenero TS-FL-200</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">單簧管</span>
+                <span class="product-model">Tenero TS-CL-200</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">低音單簧管</span>
+                <span class="product-model">Tenero TS-BCL-100</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">中音色士風</span>
+                <span class="product-model">Tenero TS-SA-200</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">次中音色士風</span>
+                <span class="product-model">Tenero TS-TSA-100</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">小號</span>
+                <span class="product-model">Tenero TS-TP-200</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">長號</span>
+                <span class="product-model">Tenero TS-TB-200</span>
+            </div>
+            <div class="product-item">
+                <span class="product-name">上低音號</span>
+                <span class="product-model">Tenero TS-EU-100</span>
+            </div>
+
+            <!-- 代理品牌/配件/其他 -->
+            <div class="brand-category">代理品牌及打擊/其他樂器</div>
+            <div class="product-item"><span class="product-name">木箱鼓</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">夏威夷小結他 DIY 套裝</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">夏威夷小結他</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">17 音拇指琴</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">古典結他</span><span class="product-model">Yamaha F310</span></div>
+            <div class="product-item"><span class="product-name">手提電子鼓</span><span class="product-model">Tenero TS-RKY-100</span></div>
+            <div class="product-item"><span class="product-name">口風琴</span><span class="product-model">SUZUKI MX-37D</span></div>
+            <div class="product-item"><span class="product-name">口琴</span><span class="product-model">SUZUKI W24</span></div>
+            <div class="product-item"><span class="product-name">敲擊套裝</span><span class="product-model">Tenero TS-PE-100</span></div>
+            
+            <div class="brand-category">中國民族樂器</div>
+            <div class="product-item"><span class="product-name">笛子 (杭州普及 G 調)</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">嗩吶 (北京普及 D 調)</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">洞簫 (廣州紫竹 8 孔)</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">笙 (天津 21 簧竹笙)</span><span class="product-model">--</span></div>
+            <div class="product-item"><span class="product-name">柳琴</span><span class="product-model">敦煌 654</span></div>
+            <div class="product-item"><span class="product-name">琵琶</span><span class="product-model">敦煌 594</span></div>
+            <div class="product-item"><span class="product-name">琵琶</span><span class="product-model">敦煌 597</span></div>
+            <div class="product-item"><span class="product-name">小阮</span><span class="product-model">敦煌 663</span></div>
+            <div class="product-item"><span class="product-name">中阮</span><span class="product-model">北京樂海 511</span></div>
+            <div class="product-item"><span class="product-name">大阮</span><span class="product-model">敦煌 661</span></div>
+            <div class="product-item"><span class="product-name">揚琴</span><span class="product-model">北京樂海 402</span></div>
+            <div class="product-item"><span class="product-name">古箏</span><span class="product-model">敦煌 696D 21 弦</span></div>
+            <div class="product-item"><span class="product-name">二胡</span><span class="product-model">敦煌 04A</span></div>
+            <div class="product-item"><span class="product-name">中胡</span><span class="product-model">蘇州 3.2 明清</span></div>
+            
+            <div class="brand-category">傳統敲擊樂器</div>
+            <div class="product-item"><span class="product-name">扁鼓</span><span class="product-model">12 吋</span></div>
+            <div class="product-item"><span class="product-name">中國大鼓</span><span class="product-model">20 吋</span></div>
+
+        </div>
+    </section>
+
+    <!-- 底部联系方式 -->
+    <footer class="footer">
+        <h3>聯絡我們</h3>
+        <div class="footer-info">
+            <p>Tenero Music Limited</p>
+            <p>沙田第一城19座15樓H</p>
+            <p>Email: <a href="mailto:cs@teneromusic.com">cs@teneromusic.com</a></p>
+            <p>電話: <a href="tel:55777252">5577 7252</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
